@@ -1,0 +1,71 @@
+.about-page {
+  background-color: #0A0A0A;
+  color: #fff;
+  min-height: 100vh;
+  direction: rtl;
+}
+
+.about-hero {
+  padding: 100px 20px 80px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-label {
+  display: inline-block;
+  color: #f97316;
+  background-color: #2a211b;
+  border: 1px solid #f97316;
+  border-radius: 20px;
+  padding: 7px 20px;
+  margin-bottom: 25px;
+}
+
+.about-hero h1 {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.about-hero h1 span {
+  color: #f97316;
+}
+
+.about-hero p {
+  color: #aaa;
+  font-size: 20px;
+  line-height: 1.9;
+  max-width: 750px;
+  margin: auto;
+}
+.about-story {
+  max-width: 1140px;
+  margin: 0 auto 80px;
+  padding: 60px;
+  background-color: #111111;
+  border: 1px solid #333;
+  border-radius: 20px;
+  text-align: right;
+}
+
+.about-story-content > span {
+  color: #f97316;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.about-story h2 {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.5;
+  margin: 20px 0;
+  color: #fff;
+}
+
+.about-story p {
+  color: #aaa;
+  font-size: 18px;
+  line-height: 2;
+  margin: 0;
+}

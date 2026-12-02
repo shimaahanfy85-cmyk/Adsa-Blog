@@ -1,0 +1,243 @@
+.blog-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.blog-hero-label {
+  color: #F97316;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #ff6b35;
+border-radius: 50px;
+padding: 6px 16px;
+background-color: #23160B;
+color: #F97316;
+}
+.blog-hero h1 {
+  color: white;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+}
+.article{
+    color: #FAA920;
+}
+.blog-hero p {
+  color: #999;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 600px;
+}
+
+body{
+    background: black;
+}
+.blog-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 20px 0;
+}
+.blog-search {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #fff;
+  font-size: 14px;
+  width: 300px;
+  outline: none;
+}
+.blog-category-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.blog-category-filter button {
+  background-color: transparent;
+  border: 1px solid #333;
+  border-radius: 50px;
+  padding: 10px 18px;
+  color: #999;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.blog-category-filter button:hover {
+  /* background-color: #ff6b35; */
+  color: #fff;
+  border-color: #ff6b35;
+}
+.blog-category-filter button:focus {
+  background-color: #ff6b35;
+  color: #fff;
+  border-color: #ff6b35;
+  outline: none;
+}
+.blog-view-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.blog-view-toggle button {
+  width: 42px;
+  height: 42px;
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 10px;
+  color: #999;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.blog-view-toggle button:hover {
+  /* background-color: #ff6b35; */
+  color: #fff;
+  border-color: #ff6b35;
+}
+.blog-view-toggle button:focus {
+  background-color: #ff6b35;
+  color: #fff;
+  border-color: #ff6b35;
+  outline: none;
+}
+.blog-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 24px;
+}
+.blog-count {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+.blog-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+  padding: 0 5px;
+}
+
+.blog-count {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 0;
+}
+
+.blog-view-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.blog-view-toggle button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background-color: #1f2937;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.blog-category-filter button.active {
+  background-color: #FF5F00;
+  color: white;
+  border-color: #FF5F00;
+}
+.blog-view-toggle .clear-filter {
+  width: auto;
+  height: auto;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: #FF5F00;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.blog-view-toggle .clear-filter:hover,
+.blog-view-toggle .clear-filter:focus {
+  background: transparent;
+  border: none;
+  color: #FF5F00;
+}
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  padding: 40px 20px;
+  gap: 15px;
+}
+.empty-icon {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.empty-state h2 {
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+.empty-state p {
+  color: #999;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 450px;
+}
+.empty-state button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #FF5F00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.empty-state button:hover {
+  background-color: #e65300;
+}
+.blog-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 60px;
+}
+.blog-cards-container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.blog-cards-container.list {
+  grid-template-columns: 1fr;
+}
+.blog-view-toggle button.active {
+  background-color: #FF5F00;
+  color: white;
+  border-color: #FF5F00;
+}
