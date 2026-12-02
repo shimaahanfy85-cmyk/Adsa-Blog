@@ -20,7 +20,9 @@ function App() {
     ]},
     {path:"*", element:<Notfound/>},
    
-  ])
+  ], {
+  basename: "/Adsa-Blog"
+})
   
   
 
